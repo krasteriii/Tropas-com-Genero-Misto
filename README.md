@@ -28,12 +28,22 @@ Isso garante:
 - Mount & Blade II: Bannerlord (v1.0.0 ou superior)
 - [Harmony (Bannerlord.Harmony)](https://www.nexusmods.com/mountandblade2bannerlord/mods/2006)
 
-## Instalação
+## Instalação (usuário final)
+
+Não precisa compilar — a DLL já vem pronta em `bin/Win64_Shipping_Client/`.
 
 1. Instale o `Bannerlord.Harmony`
-2. Coloque a pasta `Tropas-com-Genero-Misto` em `Modules/`
+2. Copie a pasta `Tropas-com-Genero-Misto` inteira para `Mount & Blade II Bannerlord/Modules/`
 3. Ative o mod no Launcher (ordem: `Native` → `SandBoxCore` → `Sandbox` → `Bannerlord.Harmony` → `Tropas-com-Genero-Misto`)
 4. Inicie o jogo
+
+## Compilação (apenas para desenvolvedores)
+
+Se quiser modificar o código-fonte:
+
+1. Instale o [.NET SDK](https://dotnet.microsoft.com/download) (8 ou superior)
+2. Rode `dotnet build src/TropasComGeneroMisto.csproj -c Release`
+3. O DLL é gerado em `bin/Win64_Shipping_Client/`
 
 ## Configuração
 
