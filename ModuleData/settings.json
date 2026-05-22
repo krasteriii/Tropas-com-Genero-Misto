@@ -1,0 +1,22 @@
+{
+  "Enabled": true,
+  "FemaleRatio": 0.3,
+  "ApplyToAllCultures": true,
+  "EnabledCultures": ["empire", "sturgia", "aserai", "vlandia", "battania", "khuzait"],
+  "IncludeInfantry": true,
+  "IncludeArchers": true,
+  "IncludeCavalry": true,
+  "IncludeHorseArchers": true,
+  "IncludeNobleTroops": true,
+  "IncludeRegularTroops": true,
+  "IncludeMilitia": true,
+  "IncludeMercenaries": true,
+  "IncludeBandits": false,
+  "ExcludeTier1": false,
+  "MaxTroopTier": 6,
+  "MinTroopTier": 1,
+  "ExcludedTroopIds": [],
+  "IncludedTroopIds": [],
+  "VerboseLogging": false,
+  "RandomSeed": 42
+}
